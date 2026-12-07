@@ -1,0 +1,8 @@
+:root{--kertas:#f3eee4;--tinta:#1d2a26;--hijau:#2f5d50;--tembaga:#c0643a}
+*{box-sizing:border-box}body{margin:0;background:var(--kertas);color:var(--tinta);font:17px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:42rem;margin:0 auto;padding:3.5rem 1.4rem 5rem}
+h1{font:700 2rem/1.15 "Trebuchet MS",sans-serif;margin:0 0 .4rem;letter-spacing:-.01em}
+h2{font:700 1.15rem "Trebuchet MS",sans-serif;margin:2.2rem 0 .4rem;color:var(--hijau)}
+.garis{height:4px;width:5rem;background:var(--tembaga);margin:1rem 0 2rem}
+a{color:var(--hijau)}small,.kecil{color:#58645f;font-size:.9rem}
+nav{font:600 .95rem "Trebuchet MS",sans-serif;margin-bottom:2.5rem}nav a{margin-right:1.2rem}
